@@ -1,9 +1,12 @@
 
 <div align="center">
 
+
 <a href="https://github.com/B-Lokgesh">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F33&height=200&section=header&text=LOKGESH%20B&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Frontend%20Developer&descAlignY=55&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F33&height=200&section=header&text=Get%20to%20Know%20Me&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45"/>
 </a>
+
+
 
 # Hey there, I'm Lokgesh 👋
 
