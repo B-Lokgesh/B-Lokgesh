@@ -5,7 +5,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F33&height=200&section=header&text=LOKGESH%20B&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Frontend%20Developer&descAlignY=55&descSize=18"/>
 </a>
 
-# Hey there, I'm Lokgesh B 👋
+# Hey there, I'm Lokgesh 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=87CEEB&center=true&vCenter=true&width=600&lines=Aspiring+Frontend+Developer;B.Tech+IT+Student;Exploring+Web+Development;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
