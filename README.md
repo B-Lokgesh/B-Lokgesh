@@ -24,12 +24,12 @@
 <tr>
 <td width="65%">
 
-- 🎓 B.Tech Information Technology student at **Kongu Engineering College**.
-- 💻 Aspiring Frontend Developer interested in building modern web experiences.
-- 🎨 Interested in UI/UX design and clean, user-friendly interfaces.
-- 🌱 Currently improving my skills in JavaScript and React.
-- 🚀 Learning by building projects and exploring new technologies.
-- 📍 Erode, Tamil Nadu, India.
+-  B.Tech Information Technology student at **Kongu Engineering College**.
+-  Aspiring Frontend Developer interested in building modern web experiences.
+-  Interested in UI/UX design and clean, user-friendly interfaces.
+-  Currently improving my skills in JavaScript and React.
+-  Learning by building projects and exploring new technologies.
+- 📍 Dindigul, Tamil Nadu, India.
 
 </td>
 <td width="35%" align="center">
